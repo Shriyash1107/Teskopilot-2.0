@@ -1,0 +1,22 @@
+﻿{
+  "name": "testpilot-ai-vscode",
+  "displayName": "TestPilot AI",
+  "description": "AI-powered autonomous testing for local web applications.",
+  "version": "0.1.0",
+  "publisher": "testpilot",
+  "type": "commonjs",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Other"],
+  "main": "./extension.js",
+  "activationEvents": ["onCommand:testpilot.run"],
+  "contributes": {
+    "commands": [
+      {
+        "command": "testpilot.run",
+        "title": "TestPilot AI: Run Local Test"
+      }
+    ]
+  }
+}
